@@ -2,8 +2,8 @@ name: Altin Makasi Guncelle
 
 on:
   schedule:
-    - cron: '*/10 * * * *' # Her 10 dakikada bir otomatik çalışır
-  workflow_dispatch: # Manuel tetikleme butonu
+    - cron: '0 6-16 * * 1-5'   # Pzt-Cum, TR 09:00 - 19:00 arası saatte 1 kez
+  workflow_dispatch:
 
 permissions:
   contents: write
