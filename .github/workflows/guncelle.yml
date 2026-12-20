@@ -2,7 +2,12 @@ name: Altin Makasi Guncelle
 
 on:
   schedule:
-    - cron: '0 6-16 * * 1-5'   # Pzt-Cum, TR 09:00 - 19:00 arası saatte 1 kez
+    # Sadece 21 Aralık günü: saat fark etmeksizin (tüm gün) 30 dakikada 1
+    - cron: '*/30 * 21 12 *'
+    # Hafta içi (Pzt-Cum) TR 09:00 - 19:00 arası (UTC 06:00 - 16:00) 30 dakikada 1
+    - cron: '*/30 6-15 * * 1-5'
+    # Kapanış verisi: TR 19:00'da (UTC 16:00) son kez çalışır
+    - cron: '0 16 * * 1-5'
   workflow_dispatch:
 
 permissions:
