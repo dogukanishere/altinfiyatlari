@@ -1,13 +1,13 @@
 {
-  "son_guncelleme": "21.12.2026 14:39",
-  "ons_usd": 3645.39,
-  "usd_try": 51.38,
-  "teorik_gram": 6021.83,
-  "piyasa_alis": 6070.66,
-  "piyasa_satis": 6092.01,
-  "makas_tl": 70.18,
-  "makas_yuzde": 1.17,
-  "durum": "DÜŞÜK",
-  "renk": "green",
-  "mesaj": "Kapalıçarşı makası dünya piyasasına oldukça yakın ve uygun seviyede."
+  "son_guncelleme": "21.12.2026 17:32",
+  "ons_usd": 3620.13,
+  "usd_try": 51.4435,
+  "teorik_gram": 5987.5,
+  "piyasa_alis": 6041.63,
+  "piyasa_satis": 6062.08,
+  "makas_tl": 74.58,
+  "makas_yuzde": 1.25,
+  "durum": "NORMAL",
+  "renk": "yellow",
+  "mesaj": "Türkiye fiziki piyasa şartlarına göre olağan marj aralığında."
 }
